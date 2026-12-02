@@ -10,9 +10,9 @@
 
 const roles = [
     "UI/UX Designer",
-    "Creative Technologist",
+    "Technologist",
     "Frontend Developer",
-    "Creative Problem Solver",
+    "Problem Solver",
     "Digital Experience Creator",
     "Tech Enthusiast",
     "Innovative Thinker"
@@ -65,7 +65,8 @@ const quotes = [
     {
         text: "Great things are done by a series of small things brought together.",
         author: "Vincent van Gogh"
-    }
+    },
+    
 ];
 
 let quoteIndex = 0;
