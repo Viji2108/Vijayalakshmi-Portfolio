@@ -1,0 +1,556 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vijayalakshmi | Creative Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<!-- 01. NAVBAR -->
+<nav class="navbar">
+    <a href="#home" class="logo">
+        <span class="logo-sparkle">✦</span>
+        <span>V<span class="logo-dot">L</span></span>
+    </a>
+
+    <div class="nav-links">
+        <a href="#home">Home</a>
+        <a href="#projects">Projects</a>
+        <a href="#education">Education</a>
+        <a href="#certificates">Certificates</a>
+    </div>
+
+    <a href="#contact" class="talk-btn">Let's Talk <span>↗</span></a>
+</nav>
+
+
+<!-- 02. HERO SECTION -->
+<section class="hero section" id="home">
+
+    <div class="hero-left">
+        <span class="small-tag"><span class="pulse"></span> AVAILABLE FOR OPPORTUNITIES</span>
+
+        <h1>Hello, I'm<br>
+            <span class="hero-name">Vijayalakshmi C.</span>
+        </h1>
+
+        <h2 class="hero-role">
+            A Creative <span id="changingRole">PPT Designer</span>
+        </h2>
+
+        <p class="hero-description">
+            Creativity meets technology. I love transforming ideas into
+            meaningful visual experiences through presentation design,
+            creative thinking and technical knowledge.
+        </p>
+
+<div class="hero-buttons">
+    <a href="assets/resume.pdf" download="Vijayalakshmi_Resume.pdf" class="resume-btn">
+        <span>✦</span> Download My Resume
+    </a>
+</div>
+
+        <div class="hero-buttons">
+            <a href="#projects" class="primary-btn">Explore My Work ↗</a>
+            <a href="#contact" class="secondary-btn">Get in Touch</a>
+        </div>
+
+        
+<div class="hero-social">
+    <a href="https://www.linkedin.com/in/c-vijayalakshmi21"
+       target="_blank"
+       rel="noopener noreferrer">
+       LinkedIn ↗
+    </a>
+
+    <span class="social-divider">|</span>
+
+    <a href="mailto:vijichella21@gmail.com">
+       Email ↗
+    </a>
+</div>
+
+    </div>
+
+    <div class="hero-right">
+        <div class="photo-frame">
+            <div class="photo-top-label">CREATIVE • CURIOUS • CONSTANT</div>
+
+            <img src="assets/profile.jpg"
+                 alt="Vijayalakshmi profile photo"
+                 class="profile-photo"
+                 onerror="this.style.display='none'; document.getElementById('photoFallback').style.display='flex'">
+
+            <div id="photoFallback" class="photo-fallback">
+                <span>YOUR PHOTO</span>
+                <small>Add assets/profile.jpg</small>
+            </div>
+
+            <div class="photo-bottom-label">
+                <span>✦</span> A little creativity goes a long way.
+            </div>
+        </div>
+
+        <div class="floating-star star-one">✦</div>
+        <div class="floating-star star-two">✧</div>
+        <div class="floating-star star-three">✦</div>
+        <div class="floating-circle"></div>
+    </div>
+
+    <div class="hero-scroll">SCROLL TO EXPLORE ↓</div>
+</section>
+
+
+<!-- 03. QUOTE SLIDER -->
+<section class="quote-section">
+    <div class="quote-label">A LITTLE INSPIRATION</div>
+
+    <div class="quote-slider">
+        <button class="quote-arrow" onclick="prevQuote()">←</button>
+
+        <div class="quote-content">
+            <div class="quote-symbol">“</div>
+            <h2 id="quoteText">Creativity is intelligence having fun.</h2>
+            <p id="quoteAuthor">Albert Einstein</p>
+        </div>
+
+        <button class="quote-arrow" onclick="nextQuote()">→</button>
+    </div>
+
+    <div class="quote-dots" id="quoteDots"></div>
+</section>
+
+
+<!-- 04. PROJECTS -->
+
+<!-- 04. PROJECTS -->
+<section class="section projects-section" id="projects">
+
+    <div class="section-heading">
+        <span class="section-tag">WHAT I'VE CREATED</span>
+        <h2>Selected <span class="italic-heading">Projects</span></h2>
+        <p>Ideas, concepts and solutions brought to life.</p>
+    </div>
+
+    <div class="project-grid">
+
+        <!-- PROJECT 01 -->
+        <article class="project-card">
+
+            <div class="project-image">
+                <img src="assets/asset-tracking.jpg"
+                     alt="Asset Tracking System"
+                     onerror="this.style.display='none'">
+
+                <div class="project-image-fallback asset-fallback">
+                    <span>01</span>
+                    <h3>ASSET TRACKING</h3>
+                </div>
+            </div>
+
+            <div class="project-info">
+                <span class="project-category">
+                    WEB APPLICATION • DESIGN
+                </span>
+
+                <h3>Asset Tracking System</h3>
+
+                <p>
+                    A centralized web-based solution designed to simplify
+                    asset tracking and management. The system helps monitor
+                    asset details, maintain organized records, improve
+                    accessibility, and support efficient asset management
+                    through a user-friendly interface.
+                </p>
+
+                <span class="view-project">PROJECT 01</span>
+            </div>
+
+        </article>
+
+
+        <!-- PROJECT 02 -->
+        <article class="project-card">
+
+            <div class="project-image">
+                <img src="assets/eye-guard.jpg"
+                     alt="Eye Guard"
+                     onerror="this.style.display='none'">
+
+                <div class="project-image-fallback eye-fallback">
+                    <span>02</span>
+                    <h3>EYE GUARD</h3>
+                </div>
+            </div>
+
+            <div class="project-info">
+                <span class="project-category">
+                    AI • COMPUTER VISION
+                </span>
+
+                <h3>Eye Guard</h3>
+
+                <p>
+                    An AI-powered eye wellness application designed to
+                    monitor screen usage and reduce digital eye strain.
+                    It focuses on identifying eye fatigue indicators such
+                    as blinking patterns, squinting, screen distance, and
+                    gaze, while providing timely alerts and wellness
+                    suggestions to encourage healthier digital habits.
+                </p>
+
+                <span class="view-project">PROJECT 02</span>
+            </div>
+
+        </article>
+
+    </div>
+
+</section>
+
+
+
+<!-- 05. EDUCATION -->
+<section class="section education-section" id="education">
+    <div class="section-heading">
+        <span class="section-tag">MY LEARNING JOURNEY</span>
+        <h2>Education & <span class="italic-heading">Growth</span></h2>
+    </div>
+
+    <div class="education-layout">
+
+        <div class="college-card">
+            <div class="cap-wrap">
+                <div class="cap-sparkle cap-sparkle-one">✦</div>
+                <div class="cap-sparkle cap-sparkle-two">✧</div>
+
+                <svg class="graduation-cap" viewBox="0 0 100 100" fill="none">
+                    <path d="M8 37 L50 17 L92 37 L50 57 Z"
+                          stroke="currentColor" stroke-width="3"
+                          stroke-linejoin="round"/>
+                    <path d="M26 47 V65 Q50 82 74 65 V47"
+                          stroke="currentColor" stroke-width="3"/>
+                    <path d="M91 38 V61"
+                          stroke="currentColor" stroke-width="3"
+                          stroke-linecap="round"/>
+                    <circle cx="91" cy="65" r="4" fill="currentColor"/>
+                </svg>
+            </div>
+
+            <span class="education-label">UNDERGRADUATE</span>
+            <h3>Sri Ramakrishna Engineering College</h3>
+            <p>B.E. Computer Science and Engineering</p>
+
+            <div class="education-meta">
+                <span>2022 — 2026</span>
+                <span>Coimbatore</span>
+            </div>
+
+            <div class="education-bottom">
+                <span>COLLEGE</span>
+                <span>✦</span>
+            </div>
+        </div>
+
+
+        <div class="school-timeline">
+
+            <div class="timeline-item">
+                <div class="timeline-dot"></div>
+                <span class="timeline-year">2020 — 2021</span>
+                <h3>HSC</h3>
+                <p>SPIC Nagar Higher Secondary School</p>
+                <div class="score">82%</div>
+                <span class="timeline-note">Higher Secondary Education</span>
+            </div>
+
+            <div class="timeline-item">
+                <div class="timeline-dot"></div>
+                <span class="timeline-year">2018 — 2019</span>
+                <h3>SSLC</h3>
+                <p>SPIC Nagar Higher Secondary School</p>
+                <div class="score">74%</div>
+                <span class="timeline-note">Secondary Education</span>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+
+<!-- 06. INTERNSHIP -->
+<section class="section milestone-section" id="milestone">
+    <div class="section-heading">
+        <span class="section-tag">PROFESSIONAL MILESTONE</span>
+        <h2>A Step Into <span class="italic-heading">Industry</span></h2>
+    </div>
+
+    <div class="internship-card" onclick="openInternship()">
+        <div class="internship-left">
+            <span class="internship-icon">✦</span>
+            <div>
+                <span class="project-category">WEB DEVELOPER INTERN</span>
+                <h3>Emglitz</h3>
+                <p>Six-week internship experience</p>
+            </div>
+        </div>
+
+        <div class="internship-right">
+            <span class="internship-date">INTERNSHIP</span>
+            <span class="internship-arrow">↗</span>
+        </div>
+    </div>
+
+    <p class="click-hint">Click to explore internship experience and certificate ↗</p>
+</section>
+
+
+<!-- 07. ONLINE CERTIFICATES -->
+<section class="section certificates-section" id="certificates">
+
+    <div class="section-heading">
+        <span class="section-tag">CONTINUOUS LEARNING</span>
+        <h2>Online <span class="italic-heading">Certificates</span></h2>
+        <p>Every certificate represents a step towards learning something new.</p>
+    </div>
+
+    <div class="certificate-grid" id="certificateGrid"></div>
+
+    <div class="gallery-bottom">
+        <button class="outline-btn" id="certificateMoreBtn"
+                onclick="toggleCertificates()">
+            View All Certificates <span>↓</span>
+        </button>
+    </div>
+
+</section>
+
+
+<!-- 08. CO-CURRICULAR -->
+<section class="section activities-section" id="activities">
+    <div class="section-heading">
+        <span class="section-tag">BEYOND THE CLASSROOM</span>
+        <h2>Co-Curricular <span class="italic-heading">Activities</span></h2>
+    </div>
+
+    <div class="activity-slider" id="coSlider">
+
+        <button class="activity-arrow" onclick="changeSlide('co',-1)">←</button>
+
+        <div class="activity-slide">
+            <div class="activity-image">
+                <img id="coImage" src="assets/cocurricular1.jpg"
+                     alt="Co curricular activity"
+                     onerror="this.style.display='none'">
+                <div class="activity-fallback" id="coFallback">ACTIVITY 01</div>
+            </div>
+
+            <div class="activity-content">
+                <span class="section-tag" id="coNumber">01 / 03</span>
+                <h3 id="coTitle">Student Engagement</h3>
+                <p id="coDescription">Participating in activities that help build communication, confidence and teamwork.</p>
+            </div>
+        </div>
+
+        <button class="activity-arrow" onclick="changeSlide('co',1)">→</button>
+
+    </div>
+
+    <div class="slider-progress" id="coProgress"></div>
+</section>
+
+
+<!-- 09. EXTRA-CURRICULAR -->
+<section class="section activities-section extra-section" id="extra">
+    <div class="section-heading">
+        <span class="section-tag">PASSION & PARTICIPATION</span>
+        <h2>Extra-Curricular <span class="italic-heading">Activities</span></h2>
+    </div>
+
+    <div class="activity-slider">
+
+        <button class="activity-arrow" onclick="changeSlide('extra',-1)">←</button>
+
+        <div class="activity-slide">
+            <div class="activity-image">
+                <img id="extraImage" src="assets/extracurricular1.jpg"
+                     alt="Extra curricular activity"
+                     onerror="this.style.display='none'">
+                <div class="activity-fallback" id="extraFallback">ACTIVITY 01</div>
+            </div>
+
+            <div class="activity-content">
+                <span class="section-tag" id="extraNumber">01 / 05</span>
+                <h3 id="extraTitle">Leadership</h3>
+                <p id="extraDescription">Taking initiative, encouraging collaboration and contributing to a positive team environment.</p>
+            </div>
+        </div>
+
+        <button class="activity-arrow" onclick="changeSlide('extra',1)">→</button>
+
+    </div>
+
+    <div class="slider-progress" id="extraProgress"></div>
+</section>
+
+
+<!-- 10. LIFE BEYOND EDUCATION -->
+<section class="section life-section" id="life">
+
+    <div class="section-heading">
+        <span class="section-tag">THE LITTLE THINGS I LOVE</span>
+        <h2>Life Beyond <span class="italic-heading">Education</span></h2>
+        <p>Life is more than deadlines — it's about passions, expression and experiences.</p>
+    </div>
+
+    <div class="life-grid">
+
+        <article class="life-card">
+            <div class="life-image">
+                <img src="assets/music.jpg" alt="Music"
+                     onerror="this.style.display='none'">
+                <div class="life-fallback music-fallback">♫</div>
+                <span class="life-number">01</span>
+            </div>
+            <div class="life-info">
+                <h3>Music</h3>
+                <p>"Music gives a soul to the universe."</p>
+            </div>
+        </article>
+
+        <article class="life-card">
+            <div class="life-image">
+                <img src="assets/dance.jpg" alt="Dance"
+                     onerror="this.style.display='none'">
+                <div class="life-fallback dance-fallback">✧</div>
+                <span class="life-number">02</span>
+            </div>
+            <div class="life-info">
+                <h3>Dance</h3>
+                <p>"Move with passion, express without words."</p>
+            </div>
+        </article>
+
+        <article class="life-card">
+            <div class="life-image">
+                <img src="assets/fashion.jpg" alt="Fashion"
+                     onerror="this.style.display='none'">
+                <div class="life-fallback fashion-fallback">✦</div>
+                <span class="life-number">03</span>
+            </div>
+            <div class="life-info">
+                <h3>Fashion & Modelling</h3>
+                <p>"Style is a way of expressing who you are."</p>
+            </div>
+        </article>
+
+    </div>
+</section>
+
+
+<!-- 11. CONTACT -->
+<footer class="contact-section" id="contact">
+
+    <div class="contact-sparkle">✦</div>
+
+    <span class="section-tag">LET'S CONNECT</span>
+    <h2>Have an idea?<br>
+        <span class="italic-heading">Let's make it happen.</span>
+    </h2>
+
+    <p>Open to opportunities, creative collaborations and new experiences.</p>
+
+    <div class="contact-links">
+        <a href="mailto:vijichella21@gmail.com" class="contact-link">
+            <span class="contact-icon">✉</span>
+            <span>
+                <small>EMAIL ME</small>
+                <strong>vijichella21@gmail.com</strong>
+            </span>
+            <span class="contact-arrow">↗</span>
+        </a>
+
+        <a href="https://www.linkedin.com/" target="_blank" class="contact-link">
+            <span class="contact-icon">in</span>
+            <span>
+                <small>CONNECT ON LINKEDIN</small>
+                <strong>LinkedIn Profile</strong>
+            </span>
+            <span class="contact-arrow">↗</span>
+        </a>
+    </div>
+
+    <div class="footer-bottom">
+        <a href="#home" class="footer-logo">VL<span>.</span> ✦</a>
+        <p>Designed with creativity & a little sparkle.</p>
+        <span>© 2026 Vijayalakshmi C.</span>
+    </div>
+</footer>
+
+
+<!-- 12. PROJECT POPUP -->
+<div class="modal" id="projectModal">
+    <div class="modal-box">
+        <button class="modal-close" onclick="closeModal('projectModal')">×</button>
+        <span class="section-tag" id="projectModalCategory">PROJECT</span>
+        <h2 id="projectModalTitle"></h2>
+        <div class="modal-image">
+            <img id="projectModalImage" src="" alt="Project image">
+        </div>
+        <h3>Project Overview</h3>
+        <p id="projectModalDescription"></p>
+        <h3>Project Demo</h3>
+        <video id="projectVideo" controls class="project-video">
+            <source id="projectVideoSource" src="" type="video/mp4">
+            Your browser does not support video.
+        </video>
+        <p class="click-hint">Add your project demo video inside the assets folder.</p>
+    </div>
+</div>
+
+
+<!-- 13. INTERNSHIP POPUP -->
+<div class="modal" id="internModal">
+    <div class="modal-box">
+        <button class="modal-close" onclick="closeModal('internModal')">×</button>
+        <span class="section-tag">PROFESSIONAL EXPERIENCE</span>
+        <h2>Web Developer Intern — Emglitz</h2>
+        <p>
+            During my six-week internship at Emglitz, I worked on the Hostel
+            Attendance Management System, gaining practical exposure to
+            interface design, website development, project workflow,
+            teamwork and application testing.
+        </p>
+        <h3>Internship Certificate</h3>
+        <img class="certificate-preview"
+             src="assets/internship-certificate.jpg"
+             alt="Internship certificate"
+             onerror="this.style.display='none'">
+        <p class="click-hint">Add your internship certificate as internship-certificate.jpg</p>
+    </div>
+</div>
+
+
+<!-- 14. CERTIFICATE POPUP -->
+<div class="modal" id="certModal">
+    <div class="modal-box certificate-modal-box">
+        <button class="modal-close" onclick="closeModal('certModal')">×</button>
+        <span class="section-tag">CERTIFICATE DETAILS</span>
+        <h2 id="certModalTitle">Certificate</h2>
+        <img id="certModalImage" class="certificate-large" src="" alt="Certificate">
+        <p id="certModalDescription"></p>
+    </div>
+</div>
+
+
+<!-- 15. JAVASCRIPT -->
+<script src="script.js"></script>
+
+</body>
+</html>
