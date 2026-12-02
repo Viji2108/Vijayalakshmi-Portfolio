@@ -197,65 +197,67 @@ document.addEventListener("keydown", function(event) {
 const certificates = [
 
     {
-        title: "Certificate 01",
-        description: "Add your course name and learning platform.",
+        title: "Power BI Plus",
+        description: "Completed Drag, Drop & Visualize with Power BI, gaining practical knowledge of data visualization and interactive dashboards.",
         image: "assets/certificate1.jpg"
     },
 
     {
-        title: "Certificate 02",
-        description: "Add your course name and learning platform.",
+        title: "Practical DevOps Security",
+        description: "Completed the Practical DevOps Security course offered by Infosys Springboard, exploring security practices in DevOps.",
         image: "assets/certificate2.jpg"
     },
 
     {
-        title: "Certificate 03",
-        description: "Add your course name and learning platform.",
+        title: "Database Normalization",
+        description: "Learned database normalization concepts through Great Learning Academy, focusing on organizing data and reducing redundancy.",
         image: "assets/certificate3.jpg"
     },
 
     {
-        title: "Certificate 04",
-        description: "Add your course name and learning platform.",
+        title: "Getting Started with AI on Jetson Nano",
+        description: "Completed NVIDIA Deep Learning Institute training, gaining introductory knowledge of AI applications using Jetson Nano.",
         image: "assets/certificate4.jpg"
     },
 
     {
-        title: "Certificate 05",
-        description: "Add your course name and learning platform.",
+        title: "Android Studio Tutorial",
+        description: "Completed an Android Studio course from Great Learning Academy, learning the fundamentals of Android development.",
         image: "assets/certificate5.jpg"
     },
 
     {
-        title: "Certificate 06",
-        description: "Add your course name and learning platform.",
+        title: "Chef DevOps Essentials",
+        description: "Completed the Chef DevOps Essentials course through Infosys Springboard, exploring automation and DevOps fundamentals.",
         image: "assets/certificate6.jpg"
     },
 
     {
-        title: "Certificate 07",
-        description: "Add your course name and learning platform.",
+        title: "C Programming Course",
+        description: "Completed a hands-on C Programming course through Skill Rack, strengthening programming fundamentals and problem-solving skills.",
         image: "assets/certificate7.jpg"
     },
 
     {
-        title: "Certificate 08",
-        description: "Add your course name and learning platform.",
+        title: "C - 50 Very-Easy Challenges",
+        description: "Successfully completed 50 beginner-friendly C programming challenges on Skill Rack to improve logical thinking and coding skills.",
         image: "assets/certificate8.jpg"
     },
 
     {
-        title: "Certificate 09",
-        description: "Add your course name and learning platform.",
+        title: "Python 3.x Programming Course",
+        description: "Completed a hands-on Python 3.x programming course through Skill Rack, building a foundation in Python programming.",
         image: "assets/certificate9.jpg"
     },
-
     {
-        title: "Certificate 10",
-        description: "Add your course name and learning platform.",
-        image: "assets/certificate10.jpg"
-    }
+    title: "Cyber Security and Privacy",
+    description: "Successfully completed the NPTEL online course on Cyber Security and Privacy, gaining knowledge of cybersecurity concepts, privacy protection and digital security.",
+    image: "assets/certificate10.jpg"
+}
+
 ];
+
+
 
 let showAllCertificates = false;
 
