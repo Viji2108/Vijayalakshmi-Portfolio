@@ -452,7 +452,7 @@ const extraActivities = [
     {
         title: "Event Participation",
         description:
-            "Sports is our Discipline and powerful strength and it's through our Handball Team.",
+           "Represented the Handball Team, demonstrating discipline, teamwork, dedication and a strong sporting spirit.",
         image: "assets/extracurricular4.jpg"
     },
 
